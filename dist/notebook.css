@@ -1,0 +1,151 @@
+.nb-page {
+  width: min(100%, 1160px);
+  margin: 0 auto;
+  padding: clamp(30px, 5vw, 72px) clamp(18px, 3.5vw, 48px) clamp(45px, 7vw, 90px);
+  box-sizing: border-box;
+  color: var(--ink);
+}
+.nb-page *, .nb-page *::before, .nb-page *::after { box-sizing: border-box; }
+.nb-intro {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 36px;
+}
+.nb-intro h1 {
+  color: var(--ink);
+  font-family: "Songti SC", "STSong", "Noto Serif CJK SC", serif;
+  font-size: clamp(2.15rem, 4.4vw, 3.65rem);
+  line-height: 1.16;
+  font-weight: 700;
+  letter-spacing: -.055em;
+  margin: 0;
+}
+.nb-intro p, .nb-empty p, .nb-about-article p { color: var(--muted); line-height: 1.8; }
+.nb-intro p { margin: 13px 0 0; font-size: 1rem; }
+
+.nb-btn, .nb-icon-btn, .nb-filters button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  font: inherit;
+  font-size: .93rem;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  background: var(--surface);
+  text-decoration: none;
+  cursor: pointer;
+}
+.nb-btn { padding: 10px 16px; min-height: 40px; border-radius: 9px; white-space: nowrap; }
+.nb-btn svg, .nb-icon-btn svg, .nb-source svg, .nb-about-article svg { flex: 0 0 auto; }
+.nb-btn:hover, .nb-icon-btn:hover, .nb-filters button:hover { border-color: var(--green); }
+.nb-btn.nb-primary { color: #f9fee9; background: #2e523d; border-color: #2e523d; }
+.nb-btn.nb-primary:hover { background: #223f2f; border-color: #223f2f; }
+.nb-icon-btn { width: 41px; height: 40px; border-radius: 9px; color: var(--muted); }
+.nb-page button:focus-visible, .nb-page a:focus-visible, .nb-page input:focus-visible,
+.nb-page textarea:focus-visible, .nb-page select:focus-visible {
+  outline: 2px solid var(--green); outline-offset: 3px;
+}
+.nb-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 0 0 19px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid var(--line);
+}
+.nb-filters button { border-radius: 999px; padding: 7px 13px; min-height: 36px; background: transparent; }
+.nb-filters button span { opacity: .72; font-variant-numeric: tabular-nums; }
+.nb-filters button[aria-pressed="true"] { background: var(--pale); border-color: var(--green); color: var(--ink); }
+.nb-empty {
+  text-align: center;
+  border-radius: 14px;
+  padding: clamp(35px, 6vw, 72px) 20px;
+  border: 1px dashed var(--line);
+  background: var(--surface);
+}
+.nb-empty-icon {
+  margin: 0 auto 17px;
+  width: 60px;
+  height: 60px;
+  display: grid;
+  place-items: center;
+  background: var(--pale);
+  color: var(--green);
+  border-radius: 16px;
+}
+.nb-empty h2, .nb-form h2, .nb-about-article h2 { font-size: clamp(1.15rem, 2.1vw, 1.45rem); margin: 0; }
+.nb-empty p { max-width: 39em; margin: 10px auto 20px; }
+.nb-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.nb-note, .nb-form, .nb-about-article {
+  min-width: 0;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+}
+.nb-note { padding: clamp(18px, 3vw, 25px); display: flex; flex-direction: column; overflow-wrap: anywhere; }
+.nb-note h2 { font-size: 1.2rem; line-height: 1.6; margin: 15px 0 3px; }
+.nb-note-head, .nb-actions, .nb-form-actions, .nb-source { display: flex; align-items: center; gap: 8px; }
+.nb-note-head { justify-content: space-between; flex-wrap: wrap; }
+.nb-stage { border-radius: 5px; padding: 3px 9px; font-size: .82rem; font-weight: 600; }
+.nb-stage-idea { color: #6b4d16; background: #efe4cd; }
+.nb-stage-writing { color: #455a71; background: #e4ecf1; }
+.nb-stage-published { color: #30573d; background: #e3eeda; }
+.nb-meta, .nb-source, .nb-storage { color: var(--muted); font-size: .86rem; }
+.nb-source { margin: 6px 0 0; line-height: 1.55; }
+.nb-body { white-space: pre-wrap; line-height: 1.8; margin: 15px 0 0; }
+.nb-actions { justify-content: flex-end; flex-wrap: wrap; margin-top: auto; padding-top: 22px; }
+.nb-confirm-copy { margin-right: auto; color: var(--muted); font-size: .9rem; }
+.nb-btn.nb-danger { background: #893c35; border-color: #893c35; color: white; }
+.nb-storage { line-height: 1.7; margin: 19px 0 0; }
+.nb-form { padding: clamp(18px, 3vw, 30px); margin-bottom: 25px; }
+.nb-form h2 { margin-bottom: 15px; }
+.nb-form label { display: grid; gap: 7px; margin-bottom: 15px; font-weight: 600; font-size: .94rem; }
+.nb-form input, .nb-form select, .nb-form textarea {
+  width: 100%;
+  min-width: 0;
+  color: var(--ink);
+  background-color: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 10px 12px;
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.6;
+}
+.nb-form select {
+  appearance: none;
+  padding-right: 35px;
+  background-image: linear-gradient(45deg, transparent 50%, var(--muted) 50%), linear-gradient(135deg, var(--muted) 50%, transparent 50%);
+  background-position: calc(100% - 17px) center, calc(100% - 12px) center;
+  background-size: 5px 5px;
+  background-repeat: no-repeat;
+}
+.nb-form textarea { resize: vertical; min-height: 7rem; }
+.nb-field-pair { display: grid; grid-template-columns: 2fr 1fr; gap: 15px; }
+.nb-form-actions { justify-content: flex-start; flex-wrap: wrap; }
+.nb-form-error { font-size: .9rem; font-weight: 600; }
+.nb-about { max-width: 880px; }
+.nb-about .nb-intro { margin-bottom: 28px; }
+.nb-about-article { padding: 0 clamp(18px, 4vw, 38px); margin-bottom: 22px; }
+.nb-about-article section { padding: 24px 0; }
+.nb-about-article section + section { border-top: 1px solid var(--line); }
+.nb-about-article h2 { display: flex; align-items: center; gap: 11px; }
+.nb-about-article h2 svg { color: var(--green); }
+.nb-about-article p { margin: 11px 0 0; max-width: 65ch; }
+@media (max-width: 650px) {
+  .nb-intro { align-items: flex-start; flex-direction: column; gap: 16px; margin-bottom: 23px; }
+  .nb-grid, .nb-field-pair { grid-template-columns: 1fr; gap: 0; }
+  .nb-grid { row-gap: 12px; }
+  .nb-filters { gap: 6px; }
+  .nb-filters button { padding: 7px 10px; }
+}
