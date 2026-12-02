@@ -1,4 +1,5 @@
 // 只收录可公开的内容。added 是本站收录日期。
+// 修改此列表并推送到 main 后，Cloudflare Pages 会自动发布。
 window.DISCOVERY_RESOURCES = [
   {
     featured: {cover: "notebook", label: "研究工具"},

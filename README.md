@@ -1,6 +1,6 @@
 # AI 发现局
 
-[打开 AI 发现局](https://ai-faxianju-atlas.stormy-amber-7101.chatgpt.site)
+[打开 AI 发现局](https://ai-discovery-djq.pages.dev/) · [原始示例站](https://ai-faxianju-atlas.stormy-amber-7101.chatgpt.site)
 
 一个可自行托管的中文 AI 精选资源站。访客可以按类别浏览资源，复制提示词，或把资料收进自己的选题夹。
 
@@ -30,11 +30,11 @@
 
 资源文件中的所有字段均会随网站公开。只填可公开的摘要、链接和已获授权的内容。访客自己的收藏、选题、进度与笔记保存在当前浏览器中，清除网站数据会移除记录。不同设备、浏览器及站点地址各自保存一份。
 
-## 免费部署到 Cloudflare Pages
+## 推送到 main 自动发布
 
-1. 在 Cloudflare 控制台进入 **Workers & Pages**，创建 Pages 项目并选择拖放文件的直接上传方式。
-2. 填入项目名，上传完整的 `dist/` 文件夹。确认上传包根目录能看到 `index.html`，然后选择 **Deploy site**。
-3. 打开控制台返回的 `pages.dev` 地址。以后更新资源时，在同一项目选择 **Create a new deployment**，上传修改后的完整 `dist/`。见 [Cloudflare Pages 直接上传文档](https://developers.cloudflare.com/pages/get-started/direct-upload/)。
+修改 `dist/resources.js` 并在本地预览后，将改动推送或合并到 `main`。Cloudflare Pages 会从 GitHub 拉取该提交，把 `dist/` 发布到 [线上站点](https://ai-discovery-djq.pages.dev/)。
+
+Pages 项目名为 `ai-discovery`，使用 GitHub 原生集成，生产分支为 `main`，项目根目录为仓库根目录，构建命令为 `exit 0`，输出目录为 `dist`。项目仅开启生产分支自动部署。可以在 Cloudflare 项目的 **Deployments** 页面查看最近一次部署的提交和状态。[Cloudflare GitHub 集成说明](https://developers.cloudflare.com/pages/configuration/git-integration/github-integration/)
 
 这个纯静态站可以在 Pages 免费计划额度内托管。中国大陆不同地区和运营商访问默认域名的速度与可达性，需要在目标网络实测。Cloudflare 中国网络另有服务条件。[Pages 免费计划限制](https://developers.cloudflare.com/pages/platform/limits/) · [Cloudflare 中国网络说明](https://developers.cloudflare.com/china-network/)
 
