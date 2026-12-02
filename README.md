@@ -1,5 +1,7 @@
 # AI 发现局
 
+[打开 AI 发现局](https://ai-faxianju-atlas.stormy-amber-7101.chatgpt.site)
+
 一个可自行托管的中文 AI 精选资源站。访客可以按类别浏览资源，复制提示词，或把资料收进自己的选题夹。
 
 本期精选、全部资源切换、按收录日期浏览、来源和推荐理由的展示，参考了 [AIHOT](https://github.com/KKKKhazix/AIHOT) 的信息组织方式。本站使用独立设计和示例数据。

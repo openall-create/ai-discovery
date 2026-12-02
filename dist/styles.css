@@ -118,7 +118,9 @@ svg.ico {display:inline-block;vertical-align:middle;flex-shrink:0}
 .footer-row {min-height:75px;gap:12px;color:var(--muted);font-size:14px}
 .footer-brand {gap:7px;font-weight:690;color:var(--ink)}
 .foot-note {font:11px var(--mono);letter-spacing:.09em}
-.footer-row a {margin-left:auto}
+.footer-links {display:flex;align-items:center;gap:17px;margin-left:auto}
+.footer-links a:hover {text-decoration:underline}
+.browse-head .kicker {color:var(--green)}
 .skip {position:absolute;left:12px;top:-100px;z-index:5;background:var(--surface);padding:8px}
 .skip:focus {top:10px}
 dialog {width:min(560px,calc(100% - 28px));max-height:86dvh;overflow:auto;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:16px;padding:0;box-shadow:0 18px 80px #11231e30}
